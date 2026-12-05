@@ -1252,6 +1252,16 @@
 		"mostRecentStripUrl": "https://www.arcamax.com/thefunnies/auntyacid/",
 		"strips": [
 			{
+				"date": "2026-12-05",
+				"imageUrl": "https://resources.arcamax.com/newspics/402/40203/4020358.gif",
+				"url": "https://www.arcamax.com/thefunnies/auntyacid/s-4358674"
+			},
+			{
+				"date": "2026-12-04",
+				"imageUrl": "https://resources.arcamax.com/newspics/402/40203/4020357.gif",
+				"url": "https://www.arcamax.com/thefunnies/auntyacid/s-4358673"
+			},
+			{
 				"date": "2026-11-30",
 				"imageUrl": "https://resources.arcamax.com/newspics/401/40124/4012409.gif",
 				"url": "https://www.arcamax.com/thefunnies/auntyacid/s-4352024"
@@ -1490,16 +1500,6 @@
 				"date": "2026-10-14",
 				"imageUrl": "https://resources.arcamax.com/newspics/397/39706/3970699.gif",
 				"url": "https://www.arcamax.com/thefunnies/auntyacid/s-4315118"
-			},
-			{
-				"date": "2026-10-13",
-				"imageUrl": "https://resources.arcamax.com/newspics/396/39697/3969702.gif",
-				"url": "https://www.arcamax.com/thefunnies/auntyacid/s-4314357"
-			},
-			{
-				"date": "2026-10-12",
-				"imageUrl": "https://resources.arcamax.com/newspics/396/39685/3968541.gif",
-				"url": "https://www.arcamax.com/thefunnies/auntyacid/s-4313559"
 			}
 		],
 		"title": "Aunty Acid",
@@ -20889,15 +20889,15 @@
 	},
 	"thefortuneteller": {
 		"author": "ArcaMax Publishing",
-		"imageUrl": "https://www.arcamax.com/jsnews/images/comics/thefortuneteller.png",
+		"imageUrl": "https://resources.arcamax.com/newspics/213/21387/2138745.jpg",
 		"isPolitical": false,
 		"language": "eng",
 		"mostRecentStripUrl": "https://www.arcamax.com/thefunnies/thefortuneteller/",
 		"strips": [
 			{
-				"date": "2021-12-06",
-				"imageUrl": "https://resources.arcamax.com/newspics/cache/lw600/213/21389/2138978.jpg",
-				"url": "https://www.arcamax.com/thefunnies/thefortuneteller/s-2547503"
+				"date": "2021-12-05",
+				"imageUrl": "https://resources.arcamax.com/newspics/cache/lw600/213/21387/2138745.jpg",
+				"url": "https://www.arcamax.com/thefunnies/thefortuneteller/s-2547270"
 			}
 		],
 		"title": "The Fortune Teller",
