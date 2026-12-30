@@ -16452,6 +16452,11 @@
 		"mostRecentStripUrl": "https://www.arcamax.com/thefunnies/replyall/",
 		"strips": [
 			{
+				"date": "2026-12-30",
+				"imageUrl": "https://resources.arcamax.com/newspics/cache/lw600/404/40406/4040672.jpg",
+				"url": "https://www.arcamax.com/thefunnies/replyall/s-4375753"
+			},
+			{
 				"date": "2026-12-29",
 				"imageUrl": "https://resources.arcamax.com/newspics/cache/lw600/403/40363/4036322.jpg",
 				"url": "https://www.arcamax.com/thefunnies/replyall/s-4371778"
@@ -16695,11 +16700,6 @@
 				"date": "2026-11-09",
 				"imageUrl": "https://resources.arcamax.com/newspics/cache/lw600/399/39939/3993921.jpg",
 				"url": "https://www.arcamax.com/thefunnies/replyall/s-4337212"
-			},
-			{
-				"date": "2026-11-08",
-				"imageUrl": "https://resources.arcamax.com/newspics/cache/lw600/398/39871/3987120.jpg",
-				"url": "https://www.arcamax.com/thefunnies/replyall/s-4331918"
 			}
 		],
 		"title": "Reply All",
@@ -20899,15 +20899,15 @@
 	},
 	"thefortuneteller": {
 		"author": "ArcaMax Publishing",
-		"imageUrl": "https://www.arcamax.com/jsnews/images/comics/thefortuneteller.png",
+		"imageUrl": "https://resources.arcamax.com/newspics/213/21388/2138889.jpg",
 		"isPolitical": false,
 		"language": "eng",
 		"mostRecentStripUrl": "https://www.arcamax.com/thefunnies/thefortuneteller/",
 		"strips": [
 			{
-				"date": "2021-12-31",
-				"imageUrl": "https://resources.arcamax.com/newspics/cache/lw600/213/21390/2139090.jpg",
-				"url": "https://www.arcamax.com/thefunnies/thefortuneteller/s-2547615"
+				"date": "2021-12-30",
+				"imageUrl": "https://resources.arcamax.com/newspics/cache/lw600/213/21388/2138889.jpg",
+				"url": "https://www.arcamax.com/thefunnies/thefortuneteller/s-2547414"
 			}
 		],
 		"title": "The Fortune Teller",
